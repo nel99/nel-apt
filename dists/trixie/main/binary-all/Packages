@@ -196,3 +196,21 @@ Description: Escritorio Nel para Nel OS
  Barra superior con isla, barra de comandos, lanzador, widgets,
  ajustes rápidos, Ajustes y Nel Update del sistema Nel OS.
 
+Package: nel-desktop
+Architecture: all
+Version: 0.5.1
+Priority: optional
+Section: x11
+Maintainer: Manuel Gonzalez Pires <nel-os@localhost>
+Depends: nel-wm (>= 0.7.3), labwc, librsvg2-common, xdg-user-dirs, xfconf, x11-xserver-utils, qt6-wayland, qtwayland5, libxcb-cursor0, qt6-gtk-platformtheme, qt5-gtk-platformtheme, libglib2.0-bin, waybar, swaybg, mako-notifier, foot, wlrctl, wlr-randr, grim, slurp, wl-clipboard, brightnessctl, python3, python3-gi, python3-gi-cairo, gir1.2-gtk-4.0, gir1.2-gtk4layershell-1.0, libgtk4-layer-shell0, gir1.2-gtk-3.0, fonts-inter, papirus-icon-theme, lightdm, lightdm-gtk-greeter, network-manager-gnome, lxpolkit, xdg-desktop-portal-wlr, xdg-desktop-portal-gtk, flatpak, libnotify-bin, pipewire-bin | pipewire, wireplumber, rfkill
+Recommends: thunar, firefox-esr, vlc
+Filename: pool/main/n/nel-desktop/nel-desktop_0.5.1_all.deb
+Size: 282212
+MD5sum: b9f5ac9039fb3bf83b4f872f30b8b938
+SHA1: 69035fe02fb9df7e6f9b9c88104fa74932c31c80
+SHA256: df6c6e4f1114c4403499700869bbde8349d77618d7f5c93e92cf86161250790b
+SHA512: 2551529fd71f8f5545060db94f570dac1b80b3f141daf3cae773d340a197fac187bd740c0f46a9f4c0570fd909f159449187b7378dee591d0d6123d7139ebf19
+Description: Escritorio Nel para Nel OS
+ Barra superior con isla, barra de comandos, lanzador, widgets,
+ ajustes rápidos, Ajustes y Nel Update del sistema Nel OS.
+
