@@ -34,3 +34,23 @@ Description: Escritorio Nel para Nel OS
  Barra superior con isla, barra de comandos, lanzador, widgets,
  ajustes rápidos, Ajustes y Nel Update del sistema Nel OS.
 
+Package: nel-wm
+Architecture: amd64
+Version: 0.1.0-1
+Priority: optional
+Section: x11
+Maintainer: Manuel Gonzalez Pires <nel-os@localhost>
+Installed-Size: 556
+Depends: labwc, xwayland, libc6 (>= 2.38), libcairo2 (>= 1.14.0), libglib2.0-0t64 (>= 2.12.0), libinput10 (>= 1.5.0), libpango-1.0-0 (>= 1.44.3), libpangocairo-1.0-0 (>= 1.22.0), libpixman-1-0 (>= 0.25.2), libpng16-16t64 (>= 1.6.46), librsvg2-2 (>= 2.46.0), libsfdo0 (>= 0.1.3), libwayland-server0 (>= 1.20.92), libwlroots-0.18 (>= 0.18.0), libxcb1, libxkbcommon0 (>= 1.0.0), libxml2 (>= 2.7.4)
+Filename: pool/main/n/nel-wm/nel-wm_0.1.0-1_amd64.deb
+Size: 196668
+MD5sum: e4ef3f5179d3472f9653df3c347e2155
+SHA1: 318bfc882d0d6295fd031dfec3bd6dc2c33eedc8
+SHA256: 3428b7f3491d8bba09adb1c7a6eb017b1accf629c9b413a5c98d524a225bea81
+SHA512: f347f11b7702a10954090466ae53d7c86af14943f5ecc619af072ac9c215d7d279cca1574c505d966fc8b76685d0f3710f41c624d803be962e66b61d826c6e37
+Homepage: https://github.com/nel99/nel-wm
+Description: Nel WM, gestor de ventanas de Nel OS (fork de labwc)
+ Compositor Wayland de Nel OS basado en labwc 0.8.3.
+ Usa la misma configuración que labwc (/etc/nel/labwc, ~/.config/labwc)
+ y sus traducciones; labwc queda instalado como plan B.
+
