@@ -564,3 +564,22 @@ Description: Nel OS Desktop, el escritorio de Nel OS
  widgets, ajustes rápidos, Ajustes y Nel Update del sistema Nel OS.
  (El paquete se sigue llamando nel-desktop por compatibilidad.)
 
+Package: nel-store
+Architecture: all
+Version: 0.1.0
+Priority: optional
+Section: admin
+Maintainer: Manuel Gonzalez Pires <nel-os@localhost>
+Depends: python3, python3-gi, gir1.2-gtk-4.0, gir1.2-flatpak-1.0, gir1.2-packagekitglib-1.0, flatpak, packagekit, librsvg2-common, desktop-file-utils
+Recommends: nel-desktop
+Filename: pool/main/n/nel-store/nel-store_0.1.0_all.deb
+Size: 20780
+MD5sum: 7575c3900bc50934e276e1853b292ffa
+SHA1: aca07e24e948a01566e34ae386836b2acbc587a4
+SHA256: a39a18892205c173f96c0480c1ca759b131ab3ae9d9aaf74967d53b96dc65a73
+SHA512: 8d3f18b399845cda04f795694787e5e71ab590d18545dc713b4b4cabc83a8644d90b5d73f5e9fdfc032f55fcbac292526b002624835485e18492056f316e24d3
+Description: Nel Store, la tienda de apps de Nel OS
+ Apps del repositorio de Nel y de Flathub en un solo sitio, con el diseño «Isla flotante»
+ de Nel OS: instalar, abrir, quitar y actualizar con progreso real. Los permisos los pide
+ polkit. Sustituye a GNOME Software en el escritorio (queda instalado pero oculto).
+
