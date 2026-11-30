@@ -1,3 +1,24 @@
+Package: nel-archivos
+Architecture: all
+Version: 0.1.0
+Priority: optional
+Section: utils
+Maintainer: Manuel Gonzalez Pires <nel-os@localhost>
+Depends: python3, python3-gi, gir1.2-gtk-4.0, gir1.2-gdkpixbuf-2.0, librsvg2-common, gvfs, udisks2, libnotify-bin, xdg-utils, desktop-file-utils
+Recommends: tumbler
+Filename: pool/main/n/nel-archivos/nel-archivos_0.1.0_all.deb
+Size: 28520
+MD5sum: 03b8a3cf551dff59ba48b12ed7e6ac8f
+SHA1: 329609a4033ef0928235681740c9a903e0865f53
+SHA256: a93a9014432adfe6c741d8be3211dd6520b5ab702718bca96fcffcaaaeac9ce5
+SHA512: 574a49a90dfefa560185a53c686b12283398dea9cd5522ab52507280a7397273eab0ed258b3f2182f66acde72b85c084ab31ae0eabc4941426a78fff0583b879
+Description: Nel Archivos, el gestor de archivos de Nel OS
+ Carpetas, búsqueda, papelera, categorías y discos (USB) con el diseño de
+ Nel OS: estilo «Isla» o «Clásico», tonos pastel, claro u oscuro.
+ Gestor por defecto de carpetas (inode/directory) y servicio
+ org.freedesktop.FileManager1 («Mostrar en carpeta» de Firefox y otras apps).
+ Todo se queda en el equipo, sin internet.
+
 Package: nel-desktop
 Architecture: all
 Version: 0.3.2
