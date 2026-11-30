@@ -602,6 +602,25 @@ Description: Nel Store, la tienda de apps de Nel OS
  de Nel OS: instalar, abrir, quitar y actualizar con progreso real. Los permisos los pide
  polkit. Sustituye a GNOME Software en el escritorio (queda instalado pero oculto).
 
+Package: nel-store
+Architecture: all
+Version: 0.2.0
+Priority: optional
+Section: admin
+Maintainer: Manuel Gonzalez Pires <nel-os@localhost>
+Depends: python3, python3-gi, gir1.2-gtk-4.0, gir1.2-flatpak-1.0, gir1.2-packagekitglib-1.0, flatpak, packagekit, librsvg2-common, desktop-file-utils
+Recommends: nel-desktop
+Filename: pool/main/n/nel-store/nel-store_0.2.0_all.deb
+Size: 28972
+MD5sum: c1123d655c565353788c9d7f6b45c544
+SHA1: 82b360be0e8442fe8289bac7e4ad968ebd5e2482
+SHA256: 719282dc000713beb196dff6bc9cb77387297903836e2c84f99e4a152463fd6a
+SHA512: 76b2e54d2d57b5d60971835a809fbfb35a65560adecc7f686d14be7d78affbaae2ca987812652cf14859effeb8a3e818a6e160629be11b6f637418ea2f5e93c6
+Description: Nel Store, la tienda de apps de Nel OS
+ Apps del repositorio de Nel y de Flathub en un solo sitio, con el diseño «Isla flotante»
+ de Nel OS: instalar, abrir, quitar y actualizar con progreso real. Los permisos los pide
+ polkit. Sustituye a GNOME Software en el escritorio (queda instalado pero oculto).
+
 Package: nel-wm
 Architecture: amd64
 Version: 0.1.0-1
