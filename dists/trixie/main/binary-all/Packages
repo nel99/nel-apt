@@ -884,6 +884,26 @@ Description: Nel OS - bienvenida de arranque (temas Plymouth nel-claro y nel-noc
  cambiarlo, «sudo /usr/lib/nel/nel-plymouth-generar && sudo update-initramfs -u».
  Instalarlo no cambia el tema en uso: lo elige Ajustes › Acceso y arranque (nel-acceso-set).
 
+Package: nel-plymouth-theme
+Architecture: all
+Version: 0.2.1
+Priority: optional
+Section: x11
+Maintainer: Manuel Gonzalez Pires <nel-os@localhost>
+Depends: plymouth, python3, python3-gi, python3-gi-cairo, gir1.2-rsvg-2.0, gir1.2-pango-1.0, fonts-inter
+Filename: pool/main/n/nel-plymouth-theme/nel-plymouth-theme_0.2.1_all.deb
+Size: 10696
+MD5sum: 791c8dec1d5d49cf0331f8ff9103f04d
+SHA1: a1a4b7bfa6c2f93c8cd24a857e26e18a9a6fb3e9
+SHA256: a85bd7f8f85cfd62fc65858584b9249411c22d1e80fcebb5627b391c11b59980
+SHA512: 83f5a48e2195492ad439a5b07072bd2785729621dcf38b9c109fe370f17a75d4f5334d9d36c12cc1f7bef4d094a9c3bf7b770bb9189a60c4178d2adbd3274cb2
+Description: Nel OS - bienvenida de arranque (temas Plymouth nel-claro y nel-noche)
+ El logo de Nel OS entra con rebote, el punto rosa late y la píldora negra dice «Preparando tu escritorio»
+ (Claro: fondo pastel; Noche: espacio con planetas y anillos). También el campo de la contraseña del disco.
+ El logo es un único SVG sustituible: /usr/share/nel/logo/nel-logo.svg (y nel-logo-noche.svg); tras
+ cambiarlo, «sudo /usr/lib/nel/nel-plymouth-generar && sudo update-initramfs -u».
+ Instalarlo no cambia el tema en uso: lo elige Ajustes › Acceso y arranque (nel-acceso-set).
+
 Package: nel-store
 Architecture: all
 Version: 0.1.0
