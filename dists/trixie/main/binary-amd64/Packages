@@ -702,6 +702,26 @@ Description: Nel OS Desktop, el escritorio de Nel OS
  widgets, ajustes rápidos, Ajustes y Nel Update del sistema Nel OS.
  (El paquete se sigue llamando nel-desktop por compatibilidad.)
 
+Package: nel-plymouth-theme
+Architecture: all
+Version: 0.1.0
+Priority: optional
+Section: x11
+Maintainer: Manuel Gonzalez Pires <nel-os@localhost>
+Depends: plymouth, python3, python3-gi, python3-gi-cairo, gir1.2-rsvg-2.0, gir1.2-pango-1.0, fonts-inter
+Filename: pool/main/n/nel-plymouth-theme/nel-plymouth-theme_0.1.0_all.deb
+Size: 9060
+MD5sum: cd4e3f3bc6c09dd73e76b72cd91917d1
+SHA1: 3a7f7bcb6fa6965ef65ac23de416775f26da38ac
+SHA256: 42860b728d322b21f7cfb090759fd10fc0221069d3c377f6aca5f656fffc37a4
+SHA512: 3e43e9dadf8195bf2c64c30236fe879486b3d6fd8bde8af430f7243a1bc30bbca852d70fe8cc5eb2bdc1ef50463fe4803a8ee08a72986547d58d7f109faef17b
+Description: Nel OS - bienvenida de arranque (temas Plymouth nel-claro y nel-noche)
+ El logo de Nel OS entra con rebote, el punto rosa late y la píldora negra dice «Preparando tu escritorio»
+ (Claro: fondo pastel; Noche: espacio con planetas y anillos). También el campo de la contraseña del disco.
+ El logo es un único SVG sustituible: /usr/share/nel/logo/nel-logo.svg (y nel-logo-noche.svg); tras
+ cambiarlo, «sudo /usr/lib/nel/nel-plymouth-generar && sudo update-initramfs -u».
+ Instalarlo no cambia el tema en uso: lo elige Ajustes › Acceso y arranque (nel-acceso-set).
+
 Package: nel-store
 Architecture: all
 Version: 0.1.0
