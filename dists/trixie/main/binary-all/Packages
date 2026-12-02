@@ -741,6 +741,25 @@ Description: Nel OS Desktop, el escritorio de Nel OS
  widgets, ajustes rápidos, Ajustes y Nel Update del sistema Nel OS.
  (El paquete se sigue llamando nel-desktop por compatibilidad.)
 
+Package: nel-discos
+Architecture: all
+Version: 0.5.1
+Priority: optional
+Section: admin
+Maintainer: Manuel Gonzalez Pires <nel-os@localhost>
+Depends: python3, python3-gi, python3-gi-cairo, gir1.2-gtk-4.0, udisks2, util-linux, fdisk, dosfstools, exfatprogs, e2fsprogs, btrfs-progs, ntfs-3g, pkexec, polkitd, fonts-inter
+Filename: pool/main/n/nel-discos/nel-discos_0.5.1_all.deb
+Size: 36780
+MD5sum: 454eb0dc9cf3175a2bb4ef023d0d4bac
+SHA1: a2c1dd6aacef3ccd6374d15429fda73ea64d71ee
+SHA256: 9eaea9b9235aac5a82fc8268b5c761368f140b582ac09e22072ca1def637bdea
+SHA512: 2719bd82566b641dadc9024725adef6171a6f17f874d73b85c1784edd3438e4aedadd0a2b08dc66a8328323228928ccb8e84fa6c8f82a127763c5345f073b909
+Description: Nel OS - Nel Discos (discos y particiones)
+ Gestor de discos de Nel OS: dispositivos con detección en caliente, mapa del disco, montar, desmontar,
+ expulsar, y una cola de cambios (formatear, crear, borrar, renombrar) que solo se escribe al pulsar Aplicar,
+ con un ayudante privilegiado (pkexec) que vuelve a comprobar cada partición por UUID y PARTUUID.
+ Pestañas Btrfs y Salud (SMART de UDisks2). En esta versión solo escribe en discos extraíbles y virtuales.
+
 Package: nel-greeter
 Architecture: all
 Version: 0.1.0
