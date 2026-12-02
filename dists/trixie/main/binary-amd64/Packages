@@ -61,6 +61,27 @@ Description: Nel Archivos, el gestor de archivos de Nel OS
  org.freedesktop.FileManager1 («Mostrar en carpeta» de Firefox y otras apps).
  Todo se queda en el equipo, sin internet.
 
+Package: nel-archivos
+Architecture: all
+Version: 0.2.4
+Priority: optional
+Section: utils
+Maintainer: Manuel Gonzalez Pires <nel-os@localhost>
+Depends: python3, python3-gi, gir1.2-gtk-4.0, gir1.2-gdkpixbuf-2.0, librsvg2-common, gvfs, udisks2, libnotify-bin, xdg-utils, desktop-file-utils, gocryptfs, fuse3, poppler-utils
+Recommends: tumbler, tesseract-ocr, tesseract-ocr-spa
+Filename: pool/main/n/nel-archivos/nel-archivos_0.2.4_all.deb
+Size: 40356
+MD5sum: c3be9eddca9cf49693121c02cf324fa6
+SHA1: 2d24d8075854c66ef7b3dfe3b7f6d0d92af69208
+SHA256: a5d81af0ff362e35a9476a26ca31ef41d11f079d3d75bd6c5f74d6c7220429ff
+SHA512: 1908fe2c237209f07b2526083771504c8709dfe65644a812dc98bcf14535aa7929d5ccd7906fc6e5ddbcd8f9b7d51db25640831719d09f1f2eac7691f632fbdc
+Description: Nel Archivos, el gestor de archivos de Nel OS
+ Carpetas, búsqueda, papelera, categorías y discos (USB) con el diseño de
+ Nel OS: estilo «Isla» o «Clásico», tonos pastel, claro u oscuro.
+ Gestor por defecto de carpetas (inode/directory) y servicio
+ org.freedesktop.FileManager1 («Mostrar en carpeta» de Firefox y otras apps).
+ Todo se queda en el equipo, sin internet.
+
 Package: nel-desktop
 Architecture: all
 Version: 0.10.11
