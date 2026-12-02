@@ -702,6 +702,27 @@ Description: Nel OS Desktop, el escritorio de Nel OS
  widgets, ajustes rápidos, Ajustes y Nel Update del sistema Nel OS.
  (El paquete se sigue llamando nel-desktop por compatibilidad.)
 
+Package: nel-greeter
+Architecture: all
+Version: 0.1.0
+Priority: optional
+Section: x11
+Maintainer: Manuel Gonzalez Pires <nel-os@localhost>
+Depends: greetd, cage, nel-acceso-config, python3, python3-gi, python3-gi-cairo, gir1.2-gtk-4.0, fonts-inter
+Recommends: network-manager, nel-plymouth-theme
+Filename: pool/main/n/nel-greeter/nel-greeter_0.1.0_all.deb
+Size: 17504
+MD5sum: 4f15a8f31b1060611947793009cddeb5
+SHA1: a68bb7031a4c2774e769461c10aa3bfb545a418f
+SHA256: e85d4fbe9d54cf1dc545d13e1fc443daabcc4c5823f7117528c68b524216b00c
+SHA512: f2c4adb7291883fe70791e0ffb42a17a8197e0072b7084ccf955e168171bc261589160d7a0aa6d906387e48771f169621c13f9604aebbf1d29479f3b97fed303
+Description: Nel OS - pantalla de acceso (Nel Login)
+ Greeter de greetd en GTK4 dentro de cage, con el diseño de Nel OS en dos temas: Claro (isla negra, tarjeta de
+ cristal sobre fondo pastel) y Noche (reloj grande, usuarios, planetas). Usuarios reales + Invitado, ojo para
+ ver la contraseña, temblor al fallar, teclado, accesibilidad (texto grande, alto contraste, teclado en
+ pantalla), Wi-Fi, Reiniciar y Apagar. La sesión arranca con nel-session (el escritorio de Nel OS).
+ Instalarlo no cambia el gestor de inicio: se activa con «nel-acceso --activar».
+
 Package: nel-plymouth-theme
 Architecture: all
 Version: 0.1.0
