@@ -820,6 +820,25 @@ Description: Nel OS - Nel Discos (discos y particiones)
  con un ayudante privilegiado (pkexec) que vuelve a comprobar cada partición por UUID y PARTUUID.
  Pestañas Btrfs y Salud (SMART de UDisks2). En esta versión solo escribe en discos extraíbles y virtuales.
 
+Package: nel-discos
+Architecture: all
+Version: 0.5.2
+Priority: optional
+Section: admin
+Maintainer: Manuel Gonzalez Pires <nel-os@localhost>
+Depends: python3, python3-gi, python3-gi-cairo, gir1.2-gtk-4.0, udisks2, util-linux, fdisk, dosfstools, exfatprogs, e2fsprogs, btrfs-progs, ntfs-3g, pkexec, polkitd, fonts-inter
+Filename: pool/main/n/nel-discos/nel-discos_0.5.2_all.deb
+Size: 36788
+MD5sum: fc990160467d550016e9c7efaf454648
+SHA1: 01cbb19adfc5f2d65f9b7cb6cb2f794ef9aaa4f3
+SHA256: bfdaf904dc84ae588c2bb3f146d7ad83271b83b5ac672267c11dbb652a6b088e
+SHA512: 4bc0a0cfc7b204de34477cf2e773aba9433689d40eebaf04f291539a0854af5cf30c6e1bac79c6940760bb8f32c2a0903552d77f60aea5c51b304b3cba4e8944
+Description: Nel OS - Nel Discos (discos y particiones)
+ Gestor de discos de Nel OS: dispositivos con detección en caliente, mapa del disco, montar, desmontar,
+ expulsar, y una cola de cambios (formatear, crear, borrar, renombrar) que solo se escribe al pulsar Aplicar,
+ con un ayudante privilegiado (pkexec) que vuelve a comprobar cada partición por UUID y PARTUUID.
+ Pestañas Btrfs y Salud (SMART de UDisks2). En esta versión solo escribe en discos extraíbles y virtuales.
+
 Package: nel-greeter
 Architecture: all
 Version: 0.1.0
