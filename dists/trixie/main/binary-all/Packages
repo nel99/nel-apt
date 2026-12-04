@@ -921,6 +921,27 @@ Description: Nel OS - pantalla de acceso (Nel Login)
  pantalla), Wi-Fi, Reiniciar y Apagar. La sesión arranca con nel-session (el escritorio de Nel OS).
  Instalarlo no cambia el gestor de inicio: se activa con «nel-acceso --activar».
 
+Package: nel-navegador
+Architecture: all
+Version: 0.4.0
+Priority: optional
+Section: web
+Maintainer: Manuel Gonzalez Pires <nel-os@localhost>
+Depends: python3 (>= 3.11), python3-gi, python3-gi-cairo, gir1.2-gtk-4.0, gir1.2-graphene-1.0, gir1.2-gdkpixbuf-2.0, gir1.2-webkit-6.0, webext-ublock-origin-chromium, fonts-inter
+Recommends: gstreamer1.0-plugins-good, gstreamer1.0-libav, gstreamer1.0-gl, xdg-desktop-portal-gtk
+Filename: pool/main/n/nel-navegador/nel-navegador_0.4.0_all.deb
+Size: 42504
+MD5sum: b95b89b86d03f7cf7668b4f928cb47ea
+SHA1: 8c66a2c1aa7b05428e5c4dd4153e63e01c29c4f9
+SHA256: 9a842bd6f1cc2f8e727cfb7a873093377779a451f045bb19adff0120a8e1fb86
+SHA512: a4829355ce39485c7f0d947abae880eb9660afae777c1c8dfe10a899476cf636e0d4b4800496312e5f0e137ae9a0600e7eef2768ed083b088acd344bc17990b9
+Description: Nel OS - Nel Navegador («Hoy» y modo deslizar)
+ Navegador de Nel OS sobre WebKitGTK 6.0. Pantalla «Hoy» con tus temas, sitios frecuentes, vistos
+ recientemente, temas del día, titulares (feeds de medios y Google News, guardados para leer sin conexión)
+ y el tiempo. Al buscar abre los 6 primeros resultados (DuckDuckGo, Mojeek de reserva) como páginas reales
+ que se pasan deslizando. Guardados, anclar y bloqueador de anuncios con las listas de uBlock Origin
+ (EasyList, EasyPrivacy, uBlock filters) convertidas al bloqueo nativo de WebKit. Todo se guarda en local.
+
 Package: nel-plymouth-theme
 Architecture: all
 Version: 0.1.0
