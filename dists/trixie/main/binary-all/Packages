@@ -979,6 +979,27 @@ Description: Nel OS - pantalla de acceso (Nel Login)
  pantalla), Wi-Fi, Reiniciar y Apagar. La sesión arranca con nel-session (el escritorio de Nel OS).
  Instalarlo no cambia el gestor de inicio: se activa con «nel-acceso --activar».
 
+Package: nel-greeter
+Architecture: all
+Version: 0.2.0
+Priority: optional
+Section: x11
+Maintainer: Manuel Gonzalez Pires <nel-os@localhost>
+Depends: greetd, cage, nel-acceso-config (>= 0.2.0), python3, python3-gi, python3-gi-cairo, gir1.2-gtk-4.0, fonts-inter
+Recommends: network-manager, nel-plymouth-theme
+Filename: pool/main/n/nel-greeter/nel-greeter_0.2.0_all.deb
+Size: 19232
+MD5sum: e565d209cc1218694430b9bdce820023
+SHA1: 9d88574b004a017f876e8c3b625a0187f3ee8ef4
+SHA256: 9ff6d2a1d2b56507c60ded71f82c4cc8b212731ffa6506df458ac4b768a611e8
+SHA512: 8b5e010ce59093babe68a69f892e488ec91f60d08d28f35bdf18c9fd5287655763bf60cb4be24d07f971bc78a4f54f20e8f22f9569bd05db90a445f2c0b9d1f9
+Description: Nel OS - pantalla de acceso (Nel Login)
+ Greeter de greetd en GTK4 dentro de cage, con el diseño de Nel OS en dos temas: Claro (isla negra, tarjeta de
+ cristal sobre fondo pastel) y Noche (reloj grande, usuarios, planetas). Usuarios reales + Invitado, ojo para
+ ver la contraseña, temblor al fallar, teclado, accesibilidad (texto grande, alto contraste, teclado en
+ pantalla), Wi-Fi, Reiniciar y Apagar. La sesión arranca con nel-session (el escritorio de Nel OS).
+ Instalarlo no cambia el gestor de inicio: se activa con «nel-acceso --activar».
+
 Package: nel-navegador
 Architecture: all
 Version: 0.4.0
