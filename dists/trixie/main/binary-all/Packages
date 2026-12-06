@@ -78,6 +78,24 @@ Description: Nel OS - configuración de la pantalla de acceso y del arranque
  (sin contraseña solo por greetd, carpeta en memoria que se borra al salir) y nel-acceso
  (--probar en la VT 3, --activar, --restaurar). Instalarlo no cambia el gestor de inicio.
 
+Package: nel-ajustes
+Architecture: all
+Version: 0.5.0
+Priority: optional
+Section: x11
+Maintainer: Manuel Gonzalez Pires
+Depends: python3, python3-gi, gir1.2-gtk-4.0, nel-desktop (>= 0.17.0), fonts-inter, network-manager, brightnessctl, wireplumber, pkexec
+Recommends: accountsservice, locales, nel-acceso-config (>= 0.2.1), bluez, mako-notifier, wlsunset, iio-sensor-proxy, pciutils, systemd-timesyncd
+Filename: pool/main/n/nel-ajustes/nel-ajustes_0.5.0_all.deb
+Size: 59264
+MD5sum: 15f203bb5436c7a665c77ca80eab8d9a
+SHA1: d18b9ef81bb4af1705fb3701b6027e80063bb3a1
+SHA256: bfa0b576438182651479b4069ff63fe8ff6fead4e35fd3ff358dca3553962480
+SHA512: bd0bcc8b34ab761c8e7fd6acc70680c43847d9c3507981c216a9b1e05c0f6b3001d32585b938f277620ac75af5a3701fe84b42b29744f88359c4d231ae85781b
+Description: Nel Ajustes, los ajustes de Nel OS
+ Tema, color, efectos, fondo y ambiente planetario, barra, isla, modos de ventana, conexiones, equipo y
+ perfiles, en una sola ventana con la isla negra de Nel.
+
 Package: nel-archivos
 Architecture: all
 Version: 0.1.0
