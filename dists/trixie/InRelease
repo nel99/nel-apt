@@ -10,41 +10,41 @@ Label: Nel OS
 Origin: Nel OS
 Suite: trixie
 MD5Sum:
- ae0a37cf4b7f6b0b08ecedefc7402380             3289 Release
- 9aea61d3381a92da5ab868d4b2565135            78580 main/binary-all/Packages
- 242f19e992485f9621d9ffc40f52b359            14790 main/binary-all/Packages.gz
- 4b8712c3da876ca085eab53f0d6e9092            12808 main/binary-all/Packages.xz
- 79d021e21ad7478de7d92cff1f14588a           113103 main/binary-amd64/Packages
- 65119534ba8d7efd3513d31cc5113024            20711 main/binary-amd64/Packages.gz
- e753391d27edf2eaa831838d068934de            17808 main/binary-amd64/Packages.xz
+ 445371ef4bfd8683e82d1e0477c75976             3289 Release
+ e7cc9c94259cfea5ab53cb8f2f1e2cfd            79684 main/binary-all/Packages
+ d6acb67e482908298f96e8284a92b235            14987 main/binary-all/Packages.gz
+ 97514b7eeb28e89d76729462b47c8563            12952 main/binary-all/Packages.xz
+ d4fbc5cea500323787cf253b14fb55b2           114207 main/binary-amd64/Packages
+ d3163d38a3354ebe1ebb6ae639c017a3            20888 main/binary-amd64/Packages.gz
+ d4c37e6a9df449578025780097b30d3b            17928 main/binary-amd64/Packages.xz
 SHA1:
- 076be9c647adb9c78ad18d954963b79fbd45413a             3289 Release
- 7ca423b1c1a7ae207192e0eef13018d9fac78035            78580 main/binary-all/Packages
- 2e165def5accdfc52df911a9bd026ddc13fa45fa            14790 main/binary-all/Packages.gz
- c9b934b22da95dee072fe93cd5f06eb4ee76ba47            12808 main/binary-all/Packages.xz
- f95c1d5272e39e92e042e054f438050cf391499d           113103 main/binary-amd64/Packages
- dc8907fe0f0d130fa848ce16048322963a3396fa            20711 main/binary-amd64/Packages.gz
- d61e94ea32dad970ec406926cfc9daed1883caa0            17808 main/binary-amd64/Packages.xz
+ c2f64ec8dcc8ca51c6ee411473c529fd84c2854e             3289 Release
+ 4fc9513ea25c3412ea4478ecbe14a5291b02be5a            79684 main/binary-all/Packages
+ 9134225134ff6ad675df41fd86bc62faae36c08b            14987 main/binary-all/Packages.gz
+ 603794d0c4acdf7dbef962bb6c056f7677937728            12952 main/binary-all/Packages.xz
+ 389cc2beb4f041a9c77e8e6fe1091472f13755ce           114207 main/binary-amd64/Packages
+ c73a1ab3a620000113d4b522dace68018d6944ae            20888 main/binary-amd64/Packages.gz
+ dfc5fbb4ce07267cd396b9811759072e16b17302            17928 main/binary-amd64/Packages.xz
 SHA256:
- edfb27eb0504e0884fc0f2b8c35c44ece2e910cc46b3e4fdac584f806b0cf1c4             3289 Release
- f6a074a48a7f9429377c45af91f629c1ee3ec9cc49ee9c9e7b6ac95ee4ec3efb            78580 main/binary-all/Packages
- c018e8d4ef6f891e60efcb437cc6bf6e039ffd0fc85916034f80101623c22090            14790 main/binary-all/Packages.gz
- 33bd8d223d86800c706d04c9e2a4f0193b6962f9964214ad703d92c073802b91            12808 main/binary-all/Packages.xz
- 728998adcb257fd323d7237ea5052a65236ef14c80f8275b643e8c1f908addae           113103 main/binary-amd64/Packages
- 2b14e6dfd1270d8b7e033371bc560b15c6f98818c57a2f52aec02ed42c92dd98            20711 main/binary-amd64/Packages.gz
- 56d6c463f4095fcc85cdcefd8ad2d74ff4ab74e61bac9f571f14e3bb1eff5f4b            17808 main/binary-amd64/Packages.xz
+ d21f3016009df2cf0bdb8e50b1e6561e952d3604b8d0ed3f5e47df90c948b8c4             3289 Release
+ d13f4f5225fce56bcd9260506ee6b4da46a3e3a34b8592acf51c129ee7ab135c            79684 main/binary-all/Packages
+ 9e3dcac2b9fefa9257195bdf920e215adce9b6716cf1a63f6b98af4a9d4cc00c            14987 main/binary-all/Packages.gz
+ 389035e62cfb83bab224c8e57484f6731f1890a76ad49a76b6d9be409855457f            12952 main/binary-all/Packages.xz
+ ede1ad3ed4cb684cd69f37c63f7176692ca008034bf7671d9480ffd56b48b437           114207 main/binary-amd64/Packages
+ 0f8018989b27032d1bcd9ded923d495e438ae264fd30d971dbbf1c30f50f6750            20888 main/binary-amd64/Packages.gz
+ 04a4e594276624fddd38eacc7af0252e1019f73f42fa41a5adde4a1c095872d7            17928 main/binary-amd64/Packages.xz
 SHA512:
- 9ccf73c79cb14576840c120dcbc9b3ff869477dc531e9ce0c7a9c7b2382ce3a7c317a93b5ecbbc6baef7a7a88f8983b5c66e67f75d92038afa84d5c090704ce9             3289 Release
- 90747b73c32937da88fe62b50930cd491d14774fbfc3457eb95bf42cee6c198f78730d3177bd8893cb992e0600de657405ade06c1fa186da4e837626f7f84523            78580 main/binary-all/Packages
- 35caddf74c77f8f2eb73bd9a82205c984af3f5caa104b6e3593121e4100f8c48b5f50f4511b706f94a7bb386c8583c791690e767e5b06f8ba478cb05d6a49c3b            14790 main/binary-all/Packages.gz
- de097781cc34c3b1793b9a0116a85a9057d577b88ac248ba1b48441af1c4898287400236c4251e8d9b252b6cde88bda08e0acd937521675caf92cd3522d8c980            12808 main/binary-all/Packages.xz
- e2beeebf3e61696343197d0599c855c70c8209f1f87f09500e2fcb0935d53a3418ac1e4fbb0ee9f1318afeff46919bb3e2f4eb38aea7c181b914227681a41dc5           113103 main/binary-amd64/Packages
- 2e083563da56783c3aee70a515d8f4c779fcf6001ec670df106e56f3ac801f0d11898c087b4384be8da606ba4ea430c34b5fb5640a1560ea9edb535c0c05e5ae            20711 main/binary-amd64/Packages.gz
- 11caf4f818681eaebb16047187dfc0ea6b7683cc8a5bef48b298512ff38f24ba7fc05945651cd048351b8187b5b4f4238ab5ef3c1ecf95fe8cdda99039d8d135            17808 main/binary-amd64/Packages.xz
+ 2fa92f8bb8d5d746e4f79d2cb56cc3f48e11bc737a439a87d02c10c1d74ed40d3c250b565952b6b22be588b64f2aff3de4f90416cbc8878503e5adee9db7d8ff             3289 Release
+ cf67b01ba3b78d1d64c704baf12f1571a42d53e80b04d552d0b2a80048ee5968efb248ccf6cfab923a982fe6e4d735df1d5dbfe93b2b01be5079cf524b4b487a            79684 main/binary-all/Packages
+ 95c4bc17063bfef7b158e716ad1fd487ea26eec8431863dbfda80cab38a5121c0e6afc69877e3f7e3c43abd551d0947b4c07c42c1e6033838e0fecec6bcccdcb            14987 main/binary-all/Packages.gz
+ a417f84637e3503d37ea1d936df6781412f03985161e8d810ef43345bcc247fa3a19126d4a142991033f87f1b5d1e85fc856183cfc6b8dccc466fbec59c6f449            12952 main/binary-all/Packages.xz
+ 70e7b96f3bcc6908eccf1fdcd8e3b3452b4f2af9a755bf30ab22f70edce322c90b4fadc291ca6951a77f6554ca0aa3302ef6e938185bc72e77028925c2228585           114207 main/binary-amd64/Packages
+ f273e4de3fa4eb421ab86b36a6f61cbb568a4f8fccbf81c89fd326e8ad3752d0d24958bf901b50eb9986e532fdb3140d52a6b7b4659eafd1f98e3e6088045f81            20888 main/binary-amd64/Packages.gz
+ 2b2647241c7f4a631f34354d971f690c4120fa4bbc52d1a3a82b59b0698f4d94185f0ef59c86181e1bf4b7ac31f5ca2ce13e754dc7b003b286c0e86d9bf3e4a7            17928 main/binary-amd64/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
 iHUEARYKAB0WIQSmtv3RyGiuCVlF1rxNtP3j14xrAgUCaxXr+AAKCRBNtP3j14xr
-AgwYAQC9jf+b6TnFBIJryFk+jCcuIuoqn41t9ANo4dr4TJNDYwD/YQy4TB1FmKhj
-qXVHrbAKAWywm2fmr+dJh8Ip8gzNeA0=
-=68I/
+AqB/AP0Uzd0yQpZFDJ18ffpDR105s1OlDqArayTKnbxC6VDd5wEA+46LgjgU7jT8
+etdGVIBC9PQ0R4omdzBPtGI5trU0CAY=
+=IEEP
 -----END PGP SIGNATURE-----

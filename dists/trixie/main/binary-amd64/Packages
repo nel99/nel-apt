@@ -58,6 +58,26 @@ Description: Nel OS - configuración de la pantalla de acceso y del arranque
  (sin contraseña solo por greetd, carpeta en memoria que se borra al salir) y nel-acceso
  (--probar en la VT 3, --activar, --restaurar). Instalarlo no cambia el gestor de inicio.
 
+Package: nel-acceso-config
+Architecture: all
+Version: 0.2.1
+Priority: optional
+Section: admin
+Maintainer: Manuel Gonzalez Pires <nel-os@localhost>
+Depends: python3, sudo, pkexec, polkitd, greetd, util-linux, systemd
+Recommends: nel-greeter, nel-plymouth-theme
+Filename: pool/main/n/nel-acceso-config/nel-acceso-config_0.2.1_all.deb
+Size: 8780
+MD5sum: 671703ca9ae868a2d81d264489da5373
+SHA1: 615642599de3740e84fb744b74879c963fc6e895
+SHA256: 587bd4248e3f34070c9a4cc3ca008e1859889e7162c112e45949923fe8beca71
+SHA512: cd8111fb1cfefa894449f8d237b4b15553651f7caab3cd8b0bc9ef439580e7dd3d29d79c97a4771715d7b5ef2ccfc0d1aba32fae74a08315a33573cb7b997fdb
+Description: Nel OS - configuración de la pantalla de acceso y del arranque
+ /etc/nel/acceso.conf (tema claro/noche/auto, invitado, último usuario, teclado), el ayudante validado
+ nel-acceso-set (polkit para Ajustes; sudo limitado para la pantalla de acceso), el usuario Invitado
+ (sin contraseña solo por greetd, carpeta en memoria que se borra al salir) y nel-acceso
+ (--probar en la VT 3, --activar, --restaurar). Instalarlo no cambia el gestor de inicio.
+
 Package: nel-archivos
 Architecture: all
 Version: 0.1.0
