@@ -1290,6 +1290,26 @@ Description: Nel WM, gestor de ventanas de Nel OS (fork de labwc)
 
 Package: nel-wm
 Architecture: amd64
+Version: 0.12.4-1
+Priority: optional
+Section: x11
+Maintainer: Manuel Gonzalez Pires <nel-os@localhost>
+Installed-Size: 784
+Depends: labwc, xwayland, libc6 (>= 2.38), libcairo2 (>= 1.14.0), libdrm2 (>= 2.4.113), libegl1, libgbm1 (>= 7.11~1), libgles2, libglib2.0-0t64 (>= 2.12.0), libinput10 (>= 1.5.0), libpango-1.0-0 (>= 1.44.3), libpangocairo-1.0-0 (>= 1.22.0), libpixman-1-0 (>= 0.25.2), libpng16-16t64 (>= 1.6.46), librsvg2-2 (>= 2.46.0), libsfdo0 (>= 0.1.3), libwayland-server0 (>= 1.20.92), libwlroots-0.18 (>= 0.18.0), libxcb1, libxkbcommon0 (>= 1.0.0), libxml2 (>= 2.7.4)
+Filename: pool/main/n/nel-wm/nel-wm_0.12.4-1_amd64.deb
+Size: 284396
+MD5sum: ed1cf89b8558730cd854423b7c60bfa8
+SHA1: 35fe767b31942bb89bb2ee0b9a0d82168f2109e4
+SHA256: 7788d8c4e04ca819649ab903184de1a7422740eb0faf0231d4f1cebbcd515a50
+SHA512: f9d6886fe55ffa53a3b9965442703bdeb176a487ee14c2dd936b7c1dec6302ff639be9a58c44c8efa360ec9bc84b32ebd373ab99a8e007a49d43d4ae1cfcff67
+Homepage: https://github.com/nel99/nel-wm
+Description: Nel WM, gestor de ventanas de Nel OS (fork de labwc)
+ Compositor Wayland de Nel OS basado en labwc 0.8.3.
+ Usa la misma configuración que labwc (/etc/nel/labwc, ~/.config/labwc)
+ y sus traducciones; labwc queda instalado como plan B.
+
+Package: nel-wm
+Architecture: amd64
 Version: 0.2.0-1
 Priority: optional
 Section: x11
