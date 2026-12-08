@@ -278,6 +278,26 @@ Description: Nel OS - actualizaciones automáticas de Debian
  Nunca reinicia: Nel OS avisa de «Reinicio pendiente» en la isla.
  El interruptor está en Ajustes › Sistema › Actualizaciones.
 
+Package: nel-auto-actualizar
+Architecture: all
+Version: 0.1.2
+Priority: optional
+Section: admin
+Maintainer: Manuel Gonzalez Pires
+Depends: unattended-upgrades, python3-apt, powermgmt-base, python3-gi, snapper, btrfs-progs, pkexec, apt (>= 2.0)
+Filename: pool/main/n/nel-auto-actualizar/nel-auto-actualizar_0.1.2_all.deb
+Size: 5152
+MD5sum: 1507a3989e9f61c390380a066eedbfd1
+SHA1: b6bc936bcd823ca8416a378e2c1cd7273f92f2f3
+SHA256: 46e46d3abf77f063cefbc16abf4ae61aa9b610f50c456995cc1108cf98169130
+SHA512: 3d9cc82ec16dc664259e2e5ab958dd8592cd19ca8a00e32a675a5a781c1decbae79bcb1991d2af9de59eac36d217df09c7cdf2e06177898ebe140bdc612c43e2
+Description: Nel OS - actualizaciones automáticas de Debian
+ Instala solas cada día, en segundo plano, las actualizaciones de seguridad,
+ las revisiones de Debian 13, trixie-updates y el kernel y firmware de
+ backports. Antes de cada lote crea una instantánea de Btrfs con Snapper.
+ Nunca reinicia: Nel OS avisa de «Reinicio pendiente» en la isla.
+ El interruptor está en Ajustes › Sistema › Actualizaciones.
+
 Package: nel-copias
 Architecture: all
 Version: 0.4.1
