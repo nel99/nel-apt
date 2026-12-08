@@ -584,6 +584,25 @@ Description: Nel OS Desktop, el escritorio de Nel OS
 
 Package: nel-desktop
 Architecture: all
+Version: 0.17.5
+Priority: optional
+Section: x11
+Maintainer: Manuel Gonzalez Pires <nel-os@localhost>
+Depends: nel-wm (>= 0.12.6), nel-auto-actualizar (>= 0.1.2), nel-copias (>= 0.4.0), nel-bloqueo (>= 0.1.1), nel-ajustes (>= 0.5.3), python3-icalendar, python3-recurring-ical-events, labwc, librsvg2-common, xdg-user-dirs, xfconf, x11-xserver-utils, qt6-wayland, qtwayland5, libxcb-cursor0, qt6-gtk-platformtheme, qt5-gtk-platformtheme, libglib2.0-bin, waybar, swaybg, mako-notifier, foot, wlrctl, wlr-randr, grim, slurp, wl-clipboard, brightnessctl, python3, python3-gi, python3-gi-cairo, gir1.2-gtk-4.0, gir1.2-gtk4layershell-1.0, libgtk4-layer-shell0, gir1.2-gtk-3.0, fonts-inter, papirus-icon-theme, nel-greeter | lightdm, network-manager-gnome, lxpolkit, xdg-desktop-portal-wlr, xdg-desktop-portal-gtk, flatpak, libnotify-bin, pipewire-bin | pipewire, wireplumber, rfkill
+Recommends: nel-archivos, nel-store, firefox-esr, vlc, power-profiles-daemon
+Filename: pool/main/n/nel-desktop/nel-desktop_0.17.5_all.deb
+Size: 305464
+MD5sum: 8304811ae34d7c687334cb4781dc5f4d
+SHA1: 14c4dd7b6550e692a6ed82abe1462f1e99f4b22b
+SHA256: d8498917a25d79ff96923545f3e9992ccbf32214024dcaaf8821c3af4e0acdd0
+SHA512: 8bb7fde1e37bec84648e0f5ffbb810634ba0bb418e23bfc8e123c46801c47ce816f6675bf2b484f0120ad555db4d816a001dccc38501ae996aa38bc098c5fac1
+Description: Nel OS Desktop, el escritorio de Nel OS
+ Nel OS Desktop: barra superior con isla, barra de comandos, lanzador,
+ widgets, ajustes rápidos, Ajustes y Nel Update del sistema Nel OS.
+ (El paquete se sigue llamando nel-desktop por compatibilidad.)
+
+Package: nel-desktop
+Architecture: all
 Version: 0.3.2
 Priority: optional
 Section: x11
