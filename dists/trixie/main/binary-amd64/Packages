@@ -1603,6 +1603,25 @@ Description: Nel Store, la tienda de apps de Nel OS
  de Nel OS: instalar, abrir, quitar y actualizar con progreso real. Los permisos los pide
  polkit. Sustituye a GNOME Software en el escritorio (queda instalado pero oculto).
 
+Package: nel-terminal
+Architecture: all
+Version: 0.1.1
+Priority: optional
+Section: x11
+Maintainer: Manuel Gonzalez Pires <nel-os@localhost>
+Provides: x-terminal-emulator
+Depends: python3 (>= 3.11), python3-gi, gir1.2-gtk-4.0, gir1.2-vte-3.91, fonts-inter, fonts-jetbrains-mono
+Filename: pool/main/n/nel-terminal/nel-terminal_0.1.1_all.deb
+Size: 20808
+MD5sum: 9e2a534a1cd62b6e7e6a55272f3ac98c
+SHA1: 1847df37a9f080e1580529474977ee4f96ef2dd8
+SHA256: aa197d376544de533671cdb160aa3df07b24f68b280f58e5dce7fa7ad4c6b849
+SHA512: cb5e5252006a0f46d6b57880b9480ca34680df197ca39bb8127abe29b48c572bfa29e293dd86da89b523261ba218e324b916012b6e27a1ec967ac053270bc66f
+Description: Nel Terminal, el terminal de Nel OS
+ Terminal de verdad (VTE) con la interfaz de Nel: sesiones con nombre, uno o
+ dos paneles, tema blanco o negro y una isla flotante con una casilla para
+ escribir órdenes y una lista de comandos preestablecidos.
+
 Package: nel-wm
 Architecture: amd64
 Version: 0.1.0-1
