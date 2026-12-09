@@ -334,6 +334,30 @@ Description: Nel OS - actualizaciones automáticas de Debian
  Nunca reinicia: Nel OS avisa de «Reinicio pendiente» en la isla.
  El interruptor está en Ajustes › Sistema › Actualizaciones.
 
+Package: nel-capsulas
+Architecture: all
+Version: 0.3.2
+Priority: optional
+Section: utils
+Maintainer: Manuel Gonzalez Pires
+Depends: python3, python3-gi, gir1.2-glib-2.0, nel-wm (>= 0.13.0), shared-mime-info, desktop-file-utils, libnotify-bin
+Recommends: python3-uno
+Filename: pool/main/n/nel-capsulas/nel-capsulas_0.3.2_all.deb
+Size: 29904
+MD5sum: 2411b71b5d439996ca65dc492b9af84e
+SHA1: d2234164b049125d4c3c58458723c66d3e0bc867
+SHA256: a316ca1a610210eddd6e4fdbc8dd11c0ebf9fecf4b4436401c88292c94fbee41
+SHA512: 47307e618fc08410a8c60a526aec390e4ec11cdfad9a61f28fad329ae0d52532f78ed9a631f8f3af2cf3dfdfc6c39dd67b9d08debfcfa5660dbea21b2f89f17b
+Description: Nel Cápsulas: guarda todo lo que tienes abierto y retómalo luego
+ Guarda en ~/Cápsulas/ las apps abiertas, su escritorio, posición, tamaño y
+ estado, para apagar el PC tranquilo y volver a tenerlo todo como lo dejaste.
+ Firefox, Chrome y Chromium vuelven con sus pestañas, su historial y lo escrito;
+ LibreOffice con lo que aún no habías guardado (sin tocar tus archivos); las
+ terminales en su carpeta. Cualquier app puede volver «tal cual» con la interfaz
+ org.nel.Capsule (/usr/share/doc/nel-capsulas/LEEME-apps.md).
+ Se usa desde la isla (círculo «Cápsulas»), su buscador o con doble clic en un
+ archivo .nelcapsula. Orden nel-capsula (guardar, listar, mostrar, abrir, borrar).
+
 Package: nel-copias
 Architecture: all
 Version: 0.4.1
