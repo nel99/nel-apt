@@ -415,6 +415,27 @@ Description: Nel OS - actualizaciones automáticas de Debian
  Nunca reinicia: Nel OS avisa de «Reinicio pendiente» en la isla.
  El interruptor está en Ajustes › Sistema › Actualizaciones.
 
+Package: nel-calendario
+Architecture: all
+Version: 0.4.0
+Priority: optional
+Section: x11
+Maintainer: Manuel Gonzalez Pires <nel-os@localhost>
+Depends: python3 (>= 3.11), python3-gi, gir1.2-gtk-4.0, python3-icalendar, python3-recurring-ical-events, python3-holidays, iso-codes, tzdata, systemd, fonts-inter
+Recommends: mako-notifier
+Filename: pool/main/n/nel-calendario/nel-calendario_0.4.0_all.deb
+Size: 44984
+MD5sum: ef444cd8fc7efb43b814ecaf52b038b1
+SHA1: f9c4f0612ce88d70745a9eab124f04f6484aaa22
+SHA256: bd9d05f271bd14dc0025f0efd8cf6f38e80086826a4df0511e59eab80a57d664
+SHA512: 6b163a7af8e2a4264801b1238f11e11b1ab55caa28f30ab15f1ef81c4e9253bfa60efc3851a2fd283759d886fb3bf12f3af4c7d1baec254a7a4bbc5f83cceeb9
+Description: Nel Calendario, el calendario de Nel OS
+ Calendario con la interfaz de Nel: isla propia con el próximo evento y el día
+ elegido, vistas Mes, Semana y Agenda, eventos repetidos, calendarios de
+ colores, festivos por región (sin internet), avisos en la isla de Nel OS
+ aunque la app esté cerrada, e importar y exportar iCalendar (.ics).
+ Los eventos se guardan en tu equipo, un archivo .ics por evento.
+
 Package: nel-capsulas
 Architecture: all
 Version: 0.3.2
