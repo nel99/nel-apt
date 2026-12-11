@@ -1451,6 +1451,26 @@ Description: Nel OS - Nel Discos (discos y particiones)
  con un ayudante privilegiado (pkexec) que vuelve a comprobar cada partición por UUID y PARTUUID.
  Pestañas Btrfs y Salud (SMART de UDisks2). En esta versión solo escribe en discos extraíbles y virtuales.
 
+Package: nel-discos
+Architecture: all
+Version: 0.6.0
+Priority: optional
+Section: admin
+Maintainer: Manuel Gonzalez Pires <nel-os@localhost>
+Depends: python3, python3-gi, python3-gi-cairo, gir1.2-gtk-4.0, udisks2, util-linux, fdisk, dosfstools, exfatprogs, e2fsprogs, btrfs-progs, ntfs-3g, pkexec, polkitd, fonts-inter
+Filename: pool/main/n/nel-discos/nel-discos_0.6.0_all.deb
+Size: 39112
+MD5sum: 27b8499e47b68297f04ee2e0496d875e
+SHA1: d51a6c2ae877b94bc0dedc8ebd47f1be0f009293
+SHA256: 067c46a1a4f8af8da0522b378a4682d8f6c0c762aad8c586a924bbbe83b76de0
+SHA512: 78b624869c5ecdfbb8d062e5154f5ffd476a61616f05680f678a3ca7ae1ccd4baaa743df439d427d93f7c8689948d48bca149e28359fc0a9da8c6d9602288fce
+Description: Nel OS - Nel Discos (discos y particiones)
+ Gestor de discos de Nel OS: ventana con una isla inferior (discos, vistas y cola de cambios), barra del
+ disco y filas de partición que se despliegan; detección en caliente, montar, desmontar,
+ expulsar, y una cola de cambios (formatear, crear, borrar, renombrar) que solo se escribe al pulsar Aplicar,
+ con un ayudante privilegiado (pkexec) que vuelve a comprobar cada partición por UUID y PARTUUID.
+ Pestañas Btrfs y Salud (SMART de UDisks2). En esta versión solo escribe en discos extraíbles y virtuales.
+
 Package: nel-greeter
 Architecture: all
 Version: 0.1.0
