@@ -1798,3 +1798,22 @@ Description: Nel Terminal, el terminal de Nel OS
  dos paneles, tema blanco o negro y una isla flotante con una casilla para
  escribir órdenes y una lista de comandos preestablecidos.
 
+Package: nel-terminal
+Architecture: all
+Version: 0.1.5
+Priority: optional
+Section: x11
+Maintainer: Manuel Gonzalez Pires <nel-os@localhost>
+Provides: x-terminal-emulator
+Depends: python3 (>= 3.11), python3-gi, gir1.2-gtk-4.0, gir1.2-vte-3.91, fonts-inter, fonts-jetbrains-mono
+Filename: pool/main/n/nel-terminal/nel-terminal_0.1.5_all.deb
+Size: 23316
+MD5sum: 0422226658bb6205c65722d66f75b7f0
+SHA1: 1f7e2b1fc424ac266d5016396133a8d768576341
+SHA256: a6c8c544e923f4747157ea816120b61f6d4b7505292b9a964c167ca8f3ab8946
+SHA512: b30ec0f33be8718638e0dd290e0017ca2fc3aa20af6ac6ed7aff866d3f2463ac761a83f46ba680f3877a307fda102d9cac5b3a6c1b617360ffd47f884495b967
+Description: Nel Terminal, el terminal de Nel OS
+ Terminal de verdad (VTE) con la interfaz de Nel: sesiones con nombre, uno o
+ dos paneles, tema blanco o negro y una isla flotante con una casilla para
+ escribir órdenes y una lista de comandos preestablecidos.
+
