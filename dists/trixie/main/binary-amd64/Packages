@@ -1555,6 +1555,29 @@ Description: Nel OS - pantalla de acceso (Nel Login)
  pantalla), Wi-Fi, Reiniciar y Apagar. La sesión arranca con nel-session (el escritorio de Nel OS).
  Instalarlo no cambia el gestor de inicio: se activa con «nel-acceso --activar».
 
+Package: nel-mail
+Architecture: all
+Version: 0.5.0
+Priority: optional
+Section: mail
+Maintainer: Manuel Gonzalez Pires <nel-os@localhost>
+Depends: python3 (>= 3.11), python3-gi, gir1.2-gtk-4.0, gir1.2-webkit-6.0, gir1.2-secret-1, gir1.2-gdkpixbuf-2.0, gnome-keyring, libpam-gnome-keyring, python3-imapclient, python3-nh3, bubblewrap, poppler-utils, util-linux, systemd, fonts-inter
+Recommends: mako-notifier
+Filename: pool/main/n/nel-mail/nel-mail_0.5.0_all.deb
+Size: 68488
+MD5sum: a05fd7018fb99027e9c7a59a23acac97
+SHA1: 07769855667e8d1d879201d691f82a7ae1de7df5
+SHA256: f1b24b0767e1f162597a736b3ee9ae36dbf42faf7ddf5084bba7b39eac5f8467
+SHA512: 2297e9fb913d5a1574099510d1e80f894e1505f6885035e48734b5b26d22ada69093e24d0cdce0e6cfacc8d65453153b8e6272c911ed5a78fde9cc7dc45d49ee
+Description: Nel Mail, el correo de Nel OS
+ Correo con la interfaz de Nel: bandeja unificada de varias cuentas (Gmail,
+ Outlook y cualquier IMAP), redactar, responder y reenviar con una cola de
+ envío que nunca pierde un mensaje, búsqueda local y avisos en la isla de
+ Nel OS aunque la ventana esté cerrada (servicio de usuario ligero).
+ Seguridad: sin JavaScript, imágenes remotas bloqueadas, destino real de cada
+ enlace, avisos de phishing calculados en tu equipo y adjuntos abiertos
+ aislados (bubblewrap). Contraseñas y tokens solo en el llavero del sistema.
+
 Package: nel-navegador
 Architecture: all
 Version: 0.4.0
