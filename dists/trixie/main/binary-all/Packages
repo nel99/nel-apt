@@ -522,6 +522,26 @@ Description: Nel Copias: copias de seguridad y volver atrás (Btrfs + Snapper)
  limpieza por límites. Ventana GTK4 (Resumen, Línea del tiempo, Ajustes, Crear
  copia), nel-copias-helper (root, pkexec) y la orden nel-copias.
 
+Package: nel-copias
+Architecture: all
+Version: 0.4.2
+Priority: optional
+Section: admin
+Maintainer: Manuel Gonzalez Pires
+Depends: python3, python3-gi, gir1.2-gtk-4.0, fonts-inter, snapper, btrfs-progs, pkexec, polkitd, util-linux, coreutils, apt (>= 2.0)
+Recommends: restic
+Filename: pool/main/n/nel-copias/nel-copias_0.4.2_all.deb
+Size: 45852
+MD5sum: d5436e08244219655a8faee264bda9e5
+SHA1: 952a12bc0cf1b7ed74816723425bc5468dbcf59f
+SHA256: 9843656efe6c74e74ffe97d04a7769707fafa238638eaba52a9a57068a088d66
+SHA512: 8f759073e7ed567a6dc3fcd57f3eed5ba5eaa169d06770357f9b229f449b7f17ed2629df2a28baa04648f03615ad7c6c85b89e8eb03013855d95ecf877663652
+Description: Nel Copias: copias de seguridad y volver atrás (Btrfs + Snapper)
+ Copias automáticas del sistema y de Mis archivos (diarias, semanales, antes de
+ cada actualización y, según el perfil, cada pocas horas), copias manuales y
+ limpieza por límites. Ventana GTK4 (Resumen, Línea del tiempo, Ajustes, Crear
+ copia), nel-copias-helper (root, pkexec) y la orden nel-copias.
+
 Package: nel-desktop
 Architecture: all
 Version: 0.10.11
