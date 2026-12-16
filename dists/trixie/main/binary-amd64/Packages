@@ -258,6 +258,24 @@ Description: Nel Ajustes, los ajustes de Nel OS
  Tema, color, efectos, fondo y ambiente planetario, barra, isla, modos de ventana, conexiones, equipo y
  perfiles, en una sola ventana con la isla negra de Nel.
 
+Package: nel-ajustes
+Architecture: all
+Version: 0.8.0
+Priority: optional
+Section: x11
+Maintainer: Manuel Gonzalez Pires
+Depends: python3, python3-gi, gir1.2-gtk-4.0, nel-desktop (>= 0.24.0), fonts-inter, network-manager, brightnessctl, wireplumber, pkexec
+Recommends: accountsservice, locales, nel-acceso-config (>= 0.2.1), bluez, mako-notifier, wlsunset, iio-sensor-proxy, pciutils, systemd-timesyncd
+Filename: pool/main/n/nel-ajustes/nel-ajustes_0.8.0_all.deb
+Size: 63540
+MD5sum: 4d640bc365ae2c6ca4be63ecdd5a01d2
+SHA1: c9ce035d57f8e02b5713f3ba4d1d0ae0c055b836
+SHA256: d2893c608ad2962dbf9c80d3eef04c00a098e1698cbd36bbc7d8039a198a8fbb
+SHA512: 191ec61ce1b0c5cd5171ec3445c3dbd4bc8cc60d4ca2862754bcfd52277bcacf131682bce7f52ee1770a909b9edde0be914775f7fe7199295e45e4dbc37bdce5
+Description: Nel Ajustes, los ajustes de Nel OS
+ Tema, color, efectos, fondo y ambiente planetario, barra, isla, modos de ventana, conexiones, equipo y
+ perfiles, en una sola ventana con la isla negra de Nel.
+
 Package: nel-archivos
 Architecture: all
 Version: 0.1.0
