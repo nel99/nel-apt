@@ -1440,6 +1440,25 @@ Description: Nel OS Desktop, el escritorio de Nel OS
 
 Package: nel-desktop
 Architecture: all
+Version: 0.29.0
+Priority: optional
+Section: x11
+Maintainer: Manuel Gonzalez Pires <nel-os@localhost>
+Depends: nel-wm (>= 0.16.1), nel-calendario (>= 0.4.0), nel-capsulas (>= 0.2.0), nel-auto-actualizar (>= 0.1.2), nel-copias (>= 0.4.0), nel-bloqueo (>= 0.1.1), nel-ajustes (>= 0.7.0), python3-icalendar, python3-recurring-ical-events, labwc, librsvg2-common, webp-pixbuf-loader, xdg-user-dirs, xfconf, x11-xserver-utils, qt6-wayland, qtwayland5, libxcb-cursor0, qt6-gtk-platformtheme, qt5-gtk-platformtheme, libglib2.0-bin, waybar, swaybg, mako-notifier, nel-terminal (>= 0.1.2), wlrctl, wlr-randr, grim, slurp, wl-clipboard, wtype, brightnessctl, python3, python3-gi, python3-gi-cairo, python3-cairo, gir1.2-secret-1, gir1.2-gtk-4.0, gir1.2-gtk4layershell-1.0, libgtk4-layer-shell0, gir1.2-gtk-3.0, fonts-inter, papirus-icon-theme, nel-greeter | lightdm, network-manager-gnome, lxpolkit, xdg-desktop-portal-wlr, xdg-desktop-portal-gtk, flatpak, libnotify-bin, pipewire-bin | pipewire, wireplumber, rfkill, pkexec
+Recommends: nel-archivos, nel-store, firefox-esr, vlc, power-profiles-daemon
+Filename: pool/main/n/nel-desktop/nel-desktop_0.29.0_all.deb
+Size: 496296
+MD5sum: fab8431346d2f3fe09439c0a64638f68
+SHA1: 5b18b474ada7f385cfa8af605d77934223c3ab0a
+SHA256: afeca84982864d5af0ee1b50403454ebf01c7ba5a05fda68ccb83cc4ef6b1416
+SHA512: 15fc28ee342c8a54f617c767772fcfc71e75bef91b4ba27b3f87a7b27e46b7317fdfac451e30ef63dab80d2470d50cbeb8db21baf8f47e91f04fc5fe147553c5
+Description: Nel OS Desktop, el escritorio de Nel OS
+ Nel OS Desktop: barra superior con isla, barra de comandos, lanzador,
+ widgets, ajustes rápidos, Ajustes y Nel Update del sistema Nel OS.
+ (El paquete se sigue llamando nel-desktop por compatibilidad.)
+
+Package: nel-desktop
+Architecture: all
 Version: 0.3.2
 Priority: optional
 Section: x11
