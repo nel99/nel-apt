@@ -2507,6 +2507,25 @@ Description: Nel OS - Nel Navegador («Hoy» y modo deslizar)
  buscar en la página, imprimir), historial, descargas, borrar datos y ajustes (ajustes.toml). Todo se
  guarda en local.
 
+Package: nel-paneles
+Architecture: amd64
+Version: 0.1.0
+Priority: optional
+Section: x11
+Maintainer: Manuel Gonzalez Pires <nel-os@localhost>
+Installed-Size: 1708
+Depends: libc6 (>= 2.39), libcairo2 (>= 1.10.0), libgcc-s1 (>= 4.2), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.54.0), libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.13.8), libgtk4-layer-shell0 (>= 1.0.2), libpango-1.0-0 (>= 1.44.3), libpangocairo-1.0-0 (>= 1.14.0), libgtk4-layer-shell0, wl-clipboard, fonts-inter, rfkill
+Recommends: network-manager, bluez, wireplumber, power-profiles-daemon
+Filename: pool/main/n/nel-paneles/nel-paneles_0.1.0_amd64.deb
+Size: 618264
+MD5sum: a4ae28febdff6c437e4574d99f38a752
+SHA1: c507fe9c5003501ec78bbf3873357574ceef5dea
+SHA256: 5e1e9d7bb7f923f89d3830ce63897c66ff5134fcd78bc192bcb46efe2f6139b2
+SHA512: 08b86f623f9c8bac80549dc3521130fe2c8a226334e8e23b950881a16a74823aeef9504201d2e5229716c992c0b59d6aa8b9b5ae5a6dec621fe21ed32f4fbf2b
+Description: Paneles de la barra de Nel OS
+ Portapapeles, Carrusel (red, sonido, energía…) y Estante, en Rust. Están siempre
+ cargados: al acercar el ratón a su palabra se abren al momento.
+
 Package: nel-plymouth-theme
 Architecture: all
 Version: 0.1.0
