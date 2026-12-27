@@ -2401,6 +2401,25 @@ Description: Nel OS - pantalla de acceso (Nel Login)
  pantalla), Wi-Fi, Reiniciar y Apagar. La sesión arranca con nel-session (el escritorio de Nel OS).
  Instalarlo no cambia el gestor de inicio: se activa con «nel-acceso --activar».
 
+Package: nel-isla
+Architecture: amd64
+Version: 0.1.0
+Priority: optional
+Section: x11
+Maintainer: Manuel Gonzalez Pires <nel-os@localhost>
+Installed-Size: 2188
+Depends: libc6 (>= 2.39), libcairo2 (>= 1.10.0), libepoxy0 (>= 1.0), libgcc-s1 (>= 4.2), libgdk-pixbuf-2.0-0 (>= 2.31.1), libglib2.0-0t64 (>= 2.58.0), libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.12.0), libgtk4-layer-shell0 (>= 1.0.2), libpango-1.0-0 (>= 1.22.0), libpangocairo-1.0-0 (>= 1.14.0), libgtk4-layer-shell0, fonts-inter, wl-clipboard, grim, slurp, rfkill, pkexec
+Recommends: nel-desktop, network-manager, bluez, wireplumber, power-profiles-daemon, brightnessctl
+Filename: pool/main/n/nel-isla/nel-isla_0.1.0_amd64.deb
+Size: 795904
+MD5sum: 9c45d071e2c51964a1e914396dda67c4
+SHA1: 501bc9cf14b3d2bc7e5d2119913632674b8d34ce
+SHA256: 26611328546ffc042f537c15b69dc3c067a8b4397692633d2f30764634bdf35e
+SHA512: ff24141972f19df54e0aa9328976b31d7e51e8d6f0c2e791bae8e0d8ceaf615bbb1b6af2e6919a9a7dc06ee022bfa799abdc9ea973d26c307d76cd6eb18fffaa
+Description: Isla de Nel OS
+ La isla de la barra superior (menú, música, enfoque, avisos, ajustes rápidos, buscador,
+ escritorios, cápsulas y Nel Monitor), en Rust. La arranca nel-desktop con «nel isla».
+
 Package: nel-mail
 Architecture: all
 Version: 0.5.0
