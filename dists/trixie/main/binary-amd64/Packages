@@ -644,6 +644,32 @@ Description: Nel Archivos, el gestor de archivos de Nel OS
  org.freedesktop.FileManager1 («Mostrar en carpeta» de Firefox y otras apps).
  Todo se queda en el equipo, sin internet.
 
+Package: nel-archivos
+Architecture: amd64
+Version: 0.3.1
+Priority: optional
+Section: utils
+Maintainer: Manuel Gonzalez Pires <nel-os@localhost>
+Installed-Size: 6060
+Depends: libc6 (>= 2.39), libcairo2 (>= 1.2.4), libgcc-s1 (>= 4.2), libgdk-pixbuf-2.0-0 (>= 2.31.1), libglib2.0-0t64 (>= 2.54.0), libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.13.5), libpango-1.0-0 (>= 1.14.0), gvfs, udisks2, libnotify-bin, xdg-utils, desktop-file-utils, gocryptfs, fuse3, poppler-utils, 7zip, libgtk-4-media-gstreamer, gstreamer1.0-plugins-good, gstreamer1.0-libav
+Recommends: tumbler, tesseract-ocr, tesseract-ocr-spa, libreoffice
+Suggests: 7zip-rar, nel-discos
+Conflicts: nel-archivos-rs
+Replaces: nel-archivos-rs
+Filename: pool/main/n/nel-archivos/nel-archivos_0.3.1_amd64.deb
+Size: 2205508
+MD5sum: 61cb6a060799ab075c43d49a12cd3389
+SHA1: 67efd0b1d6b3285acee2feb1ddb74dc77f2ff410
+SHA256: e5fb7807fe78fa9300098803225af01231fb4c48631eb8ef875656ff48918dcc
+SHA512: e5d25cb2c0170612572cdf5ea637c5425449c33b259e396ed1b91e06cee4d49e2f4efe54c28ef73d3caf2f348079b01fe1d07501384a4d63a822297b0d720db5
+Description: Nel Archivos, el gestor de archivos de Nel OS
+ Escrito en Rust. Búsqueda dentro de los documentos, vista rápida, dos
+ paneles, pestañas, reglas para Descargas, liberar espacio, carpeta privada
+ e historial para deshacer. Estilos Isla y Clásico, claro u oscuro.
+ Gestor por defecto de carpetas (inode/directory) y servicio
+ org.freedesktop.FileManager1 («Mostrar en carpeta» de Firefox y otras apps).
+ Todo se queda en el equipo, sin internet.
+
 Package: nel-auto-actualizar
 Architecture: all
 Version: 0.1.1
