@@ -366,6 +366,25 @@ Description: Nel Ajustes, los ajustes de Nel OS
  Tema, color, efectos, fondo y ambiente planetario, barra, isla, modos de ventana, conexiones, equipo y
  perfiles, en una sola ventana con la isla negra de Nel.
 
+Package: nel-ambiente
+Architecture: amd64
+Version: 0.1.0
+Priority: optional
+Section: x11
+Maintainer: Manuel Gonzalez Pires <nel-os@localhost>
+Installed-Size: 856
+Depends: libc6 (>= 2.39), libegl1, libgcc-s1 (>= 4.2), libgles2, libwayland-client0 (>= 1.11.0), libwayland-egl1 (>= 1.15.0)
+Recommends: nel-desktop
+Filename: pool/main/n/nel-ambiente/nel-ambiente_0.1.0_amd64.deb
+Size: 323140
+MD5sum: d41213dde0520f12cc6b64117c4ee695
+SHA1: 7f52c39887ddf7831cc4f867f6322ef6fb0ca02e
+SHA256: 1bed7b302103ff724410464663afa8a52f5db89b896186547f1cbbdeb996c179
+SHA512: cf914d6e6cd0f906a2751ffc0e27d931e68c7f2b59bd8270a850ded7b1d5f4244a360144a3cf1571310270ccad476961ce8c76d08a482ebbe85e71924b1bf841
+Description: Ambiente planetario de Nel OS
+ El fondo animado del escritorio (planetas, lunas, cielo y estrellas fugaces), en Rust y sin GTK:
+ una capa de Wayland dibujada con OpenGL ES. Lo arranca nel-desktop con «nel ambiente».
+
 Package: nel-archivos
 Architecture: all
 Version: 0.1.0
