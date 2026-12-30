@@ -817,6 +817,27 @@ Description: Nel Calendario, el calendario de Nel OS
  aunque la app esté cerrada, e importar y exportar iCalendar (.ics).
  Los eventos se guardan en tu equipo, un archivo .ics por evento.
 
+Package: nel-calendario
+Architecture: all
+Version: 0.4.2
+Priority: optional
+Section: x11
+Maintainer: Manuel Gonzalez Pires <nel-os@localhost>
+Depends: python3 (>= 3.11), python3-gi, gir1.2-gtk-4.0, python3-icalendar, python3-recurring-ical-events, python3-holidays, iso-codes, tzdata, systemd, fonts-inter
+Recommends: mako-notifier
+Filename: pool/main/n/nel-calendario/nel-calendario_0.4.2_all.deb
+Size: 46516
+MD5sum: 8c8cdd61093d042eede0b161f510d30f
+SHA1: 844f185bc7726c9ee2fa462eb46832069d8c719d
+SHA256: 6b4377887603d9885eed75d46e56f8eed8a81701bf0a4837e3c98ae0d6586037
+SHA512: 3b501cdfbac9eed94bfa1e716c321e1be9c73ddb00083ad505a988f039a48f3a60bb754fee354ea73e3364ac2ada704a9c9989a98858540d64dfa05e60e30f0a
+Description: Nel Calendario, el calendario de Nel OS
+ Calendario con la interfaz de Nel: isla propia con el próximo evento y el día
+ elegido, vistas Mes, Semana y Agenda, eventos repetidos, calendarios de
+ colores, festivos por región (sin internet), avisos en la isla de Nel OS
+ aunque la app esté cerrada, e importar y exportar iCalendar (.ics).
+ Los eventos se guardan en tu equipo, un archivo .ics por evento.
+
 Package: nel-capsulas
 Architecture: all
 Version: 0.3.2
