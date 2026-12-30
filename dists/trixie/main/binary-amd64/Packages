@@ -2524,6 +2524,44 @@ Description: Nel OS - pantalla de acceso (Nel Login)
  pantalla), Wi-Fi, Reiniciar y Apagar. La sesión arranca con nel-session (el escritorio de Nel OS).
  Instalarlo no cambia el gestor de inicio: se activa con «nel-acceso --activar».
 
+Package: nel-ia
+Architecture: amd64
+Version: 0.1.0
+Priority: optional
+Section: utils
+Maintainer: Manuel Gonzalez Pires <nel-os@localhost>
+Installed-Size: 16560
+Depends: libc6 (>= 2.39), libcairo2 (>= 1.10.0), libgcc-s1 (>= 4.2), libgdk-pixbuf-2.0-0 (>= 2.31.1), libglib2.0-0t64 (>= 2.54.0), libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.13.5), libgtk4-layer-shell0 (>= 1.0.2), libhunspell-1.7-0, libopus0 (>= 1.1), libpango-1.0-0 (>= 1.14.0), hunspell-es, at-spi2-core, grim, wtype, wl-clipboard, python3, poppler-utils, debconf (>= 0.5) | debconf-2.0, libglib2.0-bin, systemd, pkexec, polkitd, bash, apt, bubblewrap, wireplumber, pipewire-bin (>= 1.4), libspa-0.2-modules, fonts-inter, fonts-dejavu-mono
+Recommends: nel-terminal (>= 0.1.9), nel-copias (>= 0.4.0), network-manager, flatpak, nel-mail (>= 0.5.3), nel-calendario (>= 0.4.2), nel-desktop (>= 0.33.1), nel-wm (>= 0.17.2-1), btrfs-progs, webp-pixbuf-loader, heif-gdk-pixbuf
+Suggests: libreoffice-writer, libreoffice-calc, python3-uno, firefox-esr
+Filename: pool/main/n/nel-ia/nel-ia_0.1.0_amd64.deb
+Size: 5321372
+MD5sum: c5bf73a5113322214be93c217cd9ea9b
+SHA1: 01438abfdc54db9358407f1c3273836032818d9b
+SHA256: 06aeff20c1e527b05ca5e8f78f3da9283949be4b899b089d3d58886ba1119eed
+SHA512: 6e9d015dd13d5b4adace3ea20efeb0ea357024ffb850d7e5e0de466f7661711b4e7e1fdef1d4b50091cbec8a5ada0d74fb2726f20920f1518e948e4da2ad0f49
+Description: Nel IA, el asistente de Nel OS
+ Abre programas, busca en internet y cambia el volumen o el brillo cuando se lo
+ pides, siempre con los permisos que le des. Escribe cartas, listas y tablas en
+ LibreOffice, las cambia y las guarda en Word, Excel, ODT o PDF. Hace documentos
+ a partir de tus fotos y archivos, o iguales que otro. Encuentra tus archivos
+ por lo que pone dentro, los ordena, los mueve y les cambia el nombre, y se
+ puede deshacer. Lee el correo que le digas, deja preparada la respuesta en Nel
+ Mail y la envía solo con tu permiso; mira y apunta citas en Nel Calendario. Te
+ dice el comando que necesitas, lo ejecuta en Nel Terminal si se lo permites,
+ instala programas y actualizaciones con una copia del sistema antes y siempre
+ con tu contraseña. Puedes hablar con ella (con la voz de ChatGPT); solo
+ escucha mientras habláis. Ve las faltas mientras escribes en LibreOffice Writer,
+ en Firefox y en otros programas, y corrige, mejora o traduce lo que marques.
+ Como última vía maneja otros programas a la vista: mira su ventana, pulsa y
+ escribe, pregunta antes de enviar, comprar o borrar y se para si mueves el ratón.
+ Lo que resuelve por primera vez lo puede guardar, si quieres, para repetirlo.
+ Hace tareas programadas: a una hora, cada día, cada semana o cuando pase algo;
+ lo que necesite tu permiso lo deja preparado y te espera.
+ Lo que no es una orden sencilla se lo pregunta a
+ ChatGPT o a Claude con tu propia cuenta (hace falta la app ChatGPT o Claude
+ Code, con la sesión abierta). Al instalarlo viene todo apagado.
+
 Package: nel-isla
 Architecture: amd64
 Version: 0.1.0
