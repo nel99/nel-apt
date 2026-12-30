@@ -2436,6 +2436,29 @@ Description: Nel Mail, el correo de Nel OS
  enlace, avisos de phishing calculados en tu equipo y adjuntos abiertos
  aislados (bubblewrap). Contraseñas y tokens solo en el llavero del sistema.
 
+Package: nel-mail
+Architecture: all
+Version: 0.5.3
+Priority: optional
+Section: mail
+Maintainer: Manuel Gonzalez Pires <nel-os@localhost>
+Depends: python3 (>= 3.11), python3-gi, gir1.2-gtk-4.0, gir1.2-webkit-6.0, gir1.2-secret-1, gir1.2-gdkpixbuf-2.0, gnome-keyring, libpam-gnome-keyring, python3-imapclient, python3-nh3, bubblewrap, poppler-utils, util-linux, systemd, fonts-inter
+Recommends: mako-notifier
+Filename: pool/main/n/nel-mail/nel-mail_0.5.3_all.deb
+Size: 73940
+MD5sum: ea62870e2bde3076a527cc81f87748dd
+SHA1: 387cef456abc2d22d4fb24a15b34a64655948540
+SHA256: b24de834a3a650747b9c3194991a74e81e4b8a80b72e431117003a83f1fea46f
+SHA512: 070042b8b7825ca273772e315041b0e64ee6f6f4e6d8404ea89080aebbbca81a3788cd028b2fdd2aea67e32894cfc7dc1c14c8a904c05b5de087cda396c5e11d
+Description: Nel Mail, el correo de Nel OS
+ Correo con la interfaz de Nel: bandeja unificada de varias cuentas (Gmail,
+ Outlook y cualquier IMAP), redactar, responder y reenviar con una cola de
+ envío que nunca pierde un mensaje, búsqueda local y avisos en la isla de
+ Nel OS aunque la ventana esté cerrada (servicio de usuario ligero).
+ Seguridad: sin JavaScript, imágenes remotas bloqueadas, destino real de cada
+ enlace, avisos de phishing calculados en tu equipo y adjuntos abiertos
+ aislados (bubblewrap). Contraseñas y tokens solo en el llavero del sistema.
+
 Package: nel-navegador
 Architecture: all
 Version: 0.4.0
